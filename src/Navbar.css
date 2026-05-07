@@ -1,0 +1,66 @@
+nav {
+  background: rgba(255, 255, 255, 0.92);
+  border-right: 1px solid rgba(99, 102, 241, 0.14);
+  min-height: 100vh;
+  position: sticky;
+  top: 0;
+  padding-top: 34px;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  backdrop-filter: blur(16px);
+}
+
+nav::before {
+  content: 'TASKS';
+  font-size: 0.85rem;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: #6d67f4;
+  padding: 0 24px 18px;
+}
+
+nav div {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 0 24px 32px;
+}
+
+nav a {
+  display: block;
+  color: #111827;
+  text-decoration: none;
+  font-weight: 700;
+  padding: 16px 18px;
+  border-radius: 18px;
+  border: 1px solid transparent;
+  transition: transform 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+}
+
+nav a:hover {
+  background: rgba(99, 102, 241, 0.08);
+  border-color: rgba(99, 102, 241, 0.16);
+  transform: translateX(2px);
+}
+
+@media (max-width: 980px) {
+  nav {
+    min-height: auto;
+    border-right: none;
+    border-bottom: 1px solid rgba(148, 163, 184, 0.18);
+  }
+
+  nav div {
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 0 16px 18px;
+  }
+
+  nav a {
+    padding: 10px 14px;
+    border-radius: 12px;
+  }
+}
